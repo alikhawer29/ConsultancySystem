@@ -193,3 +193,11 @@ For support and inquiries, please contact the development team.
 ---
 
 **Note**: This is the backend API for the Lynx Consultancy System. Make sure to configure all environment variables before running the application.
+
+---
+
+## 👤 Author
+
+**Khawer Ali** — Senior Software Engineer & Tech Lead (Node.js, Laravel, React, React Native, Claude AI), Karachi, Pakistan.
+
+[Portfolio](https://khawerali.vercel.app) · [LinkedIn](https://www.linkedin.com/in/khawer95) · [GitHub](https://github.com/alikhawer29)
